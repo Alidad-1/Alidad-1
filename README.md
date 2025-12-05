@@ -1,7 +1,5 @@
 <h1 align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=2000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Ali+Dad;Fullstack+Developer" alt="Typing Animation" />
-
-
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=2000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Ali+dad;Fullstack+Developer" alt="Typing Animation" />
 </h1>
 
 <p align="center">
@@ -25,7 +23,7 @@
 <p align="center">
   <img height="48" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" />
   <img height="48" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" />
-  <img height="48" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-plain.svg" />
+<a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a>
   <img height="48" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" />
   <img height="48" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" />
   <img height="48" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" />
@@ -35,10 +33,6 @@
 
 ## 📊 GitHub Stats
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Alidad-1&show_icons=true&theme=tokyonight&title_color=00d9ff&text_color=cccccc&icon_color=00d9ff" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Alidad-1&layout=compact&theme=tokyonight&title_color=00d9ff&text_color=cccccc" />
-</p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Alidad-1&theme=modern-lilac&hide_border=true" />
@@ -46,10 +40,6 @@
 
 ---
 
-## 🐍 Contribution Snake
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Alidad-1/Alidad-1/main/output/github-contribution-grid-snake.svg" />
-</p>
 
 ---
 
